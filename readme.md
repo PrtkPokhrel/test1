@@ -1,0 +1,1 @@
+A python project to calculate your attendance. 
